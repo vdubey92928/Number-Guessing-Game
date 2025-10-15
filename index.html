@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="project4.css">
+</head>
+
+<body>
+    <div id="container">
+        <h2 id="h">Number guessing game</h2>
+        <p>Try and guess a random number between 1 and 100. </p>
+        <p>You have ten attempt to guess right answer.</p>
+        <form>
+
+            <lable for="guessfield" id="guess">Guess a number</label><br>
+                <input type="number" id="guessfield"></br>
+                <input type="submit" id="btn" value=" submit guess"><br>
+        </form>
+        <div class="result"></div>
+        <p>previous guesses : <span class="guesses"></span></pp>
+        <p>Guess remaining : <span class="remaining">10</span></p>
+        <p class="status"></p>
+        <button id="reset">Reset Game</button>
+    </div>
+    </div>
+    <script src="project4.js"></script>
+</body>
+
+</html>
